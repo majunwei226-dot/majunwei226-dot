@@ -1,6 +1,6 @@
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/dark.svg">
-  <img src="./assets/light.svg" width="100%" alt="俊伟 Junwei · 用 AI 让电商直播少一点重复劳动">
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/banner-dark.svg">
+  <img src="./assets/banner-light.svg" width="100%" alt="俊伟 Junwei · 用 AI 让电商直播少一点重复劳动">
 </picture>
 
 做电商直播时，一段商品讲解往往要录好几遍。想换一句话，还得翻录音、找位置、重新剪。我在做的 AI 智播，就是从这些小麻烦开始的。
